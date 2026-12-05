@@ -7,7 +7,7 @@
 [![Code: Apache 2.0](https://img.shields.io/badge/Code-Apache_2.0-blue.svg)](#license)
 [![Latest published: paper-v6.9.4](https://img.shields.io/badge/latest-paper--v6.9.4-brightgreen.svg)](https://github.com/CIRWEL/unitares-paper-v6/releases/latest)
 
-- 📄 [`unitares-v6.pdf`](./unitares-v6.pdf) — the paper (v6.9.4, published October 13, 2026; [version DOI](https://doi.org/10.5281/zenodo.23337711), tag [`paper-v6.9.4`](https://github.com/CIRWEL/unitares-paper-v6/releases/tag/paper-v6.9.4))
+- 📄 [`unitares-v6.pdf`](./unitares-v6.pdf) — the working paper (v6.9.5-draft, unpublished; latest published: v6.9.4, October 13, 2026, [version DOI](https://doi.org/10.5281/zenodo.23337711), tag [`paper-v6.9.4`](https://github.com/CIRWEL/unitares-paper-v6/releases/tag/paper-v6.9.4))
 - 📝 [`unitares-v6.tex`](./unitares-v6.tex) — LaTeX source
 - 🖼 [`figures/`](./figures/) — 6 figures from deployment data (Feb 20, 2026 snapshot; Apr 18, 2026 30-day window)
 - 🗒 [Release history](https://github.com/CIRWEL/unitares-paper-v6/releases) — per-version notes and frozen PDFs
@@ -125,6 +125,7 @@ Required packages: `amsmath`, `amssymb`, `mathtools`, `bm`, `graphicx`, `booktab
 
 Per-release notes and frozen PDFs are on the [GitHub releases page](https://github.com/CIRWEL/unitares-paper-v6/releases). Headline deltas:
 
+- **v6.9.5-draft (unpublished)** — aligns two figure captions (Figures 2 and 4) with Remark 3.4 and the main results text, stating that the February 20 snapshot does not isolate the contribution of damping or of the decay rate `μ = 0.8`. Measured values, body text, abstract and conclusion are unchanged.
 - **v6.9.4 (October 13, 2026)** — separates the transform's range from its observed center, removes an unsupported causal attribution to damping, and distinguishes score variation from crossing an operative threshold. Repairs the contraction proof and limits its certificate to the printed continuous field under explicit conditions; corrects the stochastic, network, equilibrium and logistic claims. Adds source-pinned offline mathematical and numerical reproductions. Historical measured results remain unchanged. The October 13 update adds archived-data access and distinguishes basin labels from intervention decisions. Release instructions source the abstract from the exact release revision.
 - **v6.9.3** — claim correction: the abstract, model section and conclusion now say the information-theoretic definitions are target semantics and the deployed estimators are tier-3 heuristics; the release retained a stability claim later corrected in v6.9.4; the 28.9% counterfactual is described as largely mechanical (the legacy coherence is nearly constant) and as showing label changes, not correctness; production start corrected to November 2025.
 - **v6.8** — operational-honesty bump: §12.4 adds a paragraph on the 2026-04-20 KG retrieval rebuild (pre-rebuild semantic scores sat at noise floor; fleet-learning claims now bounded by that era); §12.5 adds item 6 explicitly caveating retrieval-infrastructure and the PR-#54 auto-ephemeral write-bug. Grounded EISV counterfactual unaffected (inputs are `core.agent_state`, not KG content).
@@ -136,7 +137,7 @@ Per-release notes and frozen PDFs are on the [GitHub releases page](https://gith
 
 ## Citation
 
-The citation below identifies the published v6.9.4 PDF. Its [version DOI](https://doi.org/10.5281/zenodo.23337711) is fixed; the [concept DOI](https://doi.org/10.5281/zenodo.19647159) resolves to the latest archived version. Earlier versions, including [v6.9.3](https://doi.org/10.5281/zenodo.23110717), remain available.
+The citation below identifies the published v6.9.4 PDF. The working source, `unitares-v6.pdf` on `main`, and `CITATION.cff` reflect v6.9.5-draft (unpublished); no release or DOI has been issued for that revision. Published v6.9.4's [version DOI](https://doi.org/10.5281/zenodo.23337711) is fixed; the [concept DOI](https://doi.org/10.5281/zenodo.19647159) resolves to the latest archived version. Earlier versions, including [v6.9.3](https://doi.org/10.5281/zenodo.23110717), remain available.
 
 ```bibtex
 @article{wang2026unitares-v6,

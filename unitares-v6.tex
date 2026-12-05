@@ -14,7 +14,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={UNITARES: Information-Theoretic Governance of Heterogeneous Agent Fleets},
-  pdfauthor={Kenny Wang},pdfsubject={Version 6.9.4}}
+  pdfauthor={Kenny Wang},pdfsubject={Version 6.9.5-draft (unpublished)}}
 \usepackage{cleveref}
 \usepackage{natbib}
 \usepackage{xcolor}
@@ -48,7 +48,7 @@ of Heterogeneous Agent Fleets}
   \texttt{founder@cirwel.org}
 }
 
-\date{Version 6.9.4 --- October 13, 2026}
+\date{Version 6.9.5-draft --- December 4, 2026 (unpublished)}
 
 % ═══════════════════════════════════════════════════════════
 \begin{document}
@@ -1672,9 +1672,11 @@ reflects log update count.}
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{fig2_sv_scatter}
-\caption{Entropy--Void operating region. All agents have $V \in [-0.089,
-0.007]$, well within the $[-0.1, 0.1]$ predicted by damping analysis.
-Entropy remains low ($S < 0.20$) due to strong decay $\mu = 0.8$.}
+\caption{Entropy--Void operating region. In this snapshot all agents have
+$V \in [-0.089, 0.007]$, inside the $[-0.1, 0.1]$ range considered in
+Remark~\ref{rem:operating-range}, and $S < 0.20$. The snapshot does not
+isolate the contribution of damping or of the decay rate $\mu = 0.8$ to
+these ranges.}
 \label{fig:sv-scatter}
 \end{figure}
 
@@ -1722,8 +1724,8 @@ function's midpoint.
 \includegraphics[width=\columnwidth]{fig5_regime_profiles}
 \caption{Mean EISV component values by dynamical regime. Convergent
 agents show the highest $I$ and lowest $S$; divergent agents show the
-reverse pattern. The $|V|$ is small across all regimes, confirming
-effective damping.}
+reverse pattern. The $|V|$ is small across all regimes in this snapshot,
+which does not isolate the contribution of damping.}
 \label{fig:regime-profiles}
 \end{figure}
 

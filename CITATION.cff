@@ -1,15 +1,13 @@
 cff-version: 1.2.0
 title: "UNITARES: Information-Theoretic Governance of Heterogeneous Agent Fleets"
-message: "If you use this paper, please cite this published v6.9.4 version."
+message: "Unpublished working revision; cite the published v6.9.4 (DOI 10.5281/zenodo.23337711) using the README citation."
 type: article
 authors:
   - family-names: Wang
     given-names: Kenny
     affiliation: "CIRWEL Systems"
     orcid: "https://orcid.org/0009-0006-7544-2374"
-version: "v6.9.4"
-date-released: 2026-10-13
-doi: "10.5281/zenodo.23337711"
+version: "v6.9.5-draft"
 url: "https://github.com/CIRWEL/unitares-paper-v6"
 license: CC-BY-4.0
 abstract: >
